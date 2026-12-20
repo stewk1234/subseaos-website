@@ -71,9 +71,9 @@ img{max-width:100%;display:block}
 .float-card{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;box-shadow:0 20px 40px -15px rgba(0,0,0,.5);font-size:13px;display:flex;gap:10px;align-items:center;z-index:4}
 .float-card .dot{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px}
 .float-card small{display:block;color:var(--sub);font-size:11px}
-.fc1{top:70px;left:-10px;animation:float 6s ease-in-out infinite .5s}
+.fc1{top:110px;left:-70px;animation:float 6s ease-in-out infinite .5s}
 .fc2{bottom:90px;right:-20px;animation:float 8s ease-in-out infinite 1s}
-@media(max-width:520px){.fc1{left:0}.fc2{right:0}}
+@media(max-width:920px){.fc1{left:0;top:40px}.fc2{right:0}}
 
 /* sections */
 section{padding:96px 0}
