@@ -177,3 +177,4 @@ footer a:hover{color:var(--ink)}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .toc a{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--mist);text-decoration:none;color:var(--sub)}
 .toc a:hover{color:var(--ink)}
+.nav ul a.btn-gold{color:#1b1405}
