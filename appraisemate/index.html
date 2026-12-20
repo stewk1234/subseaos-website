@@ -169,7 +169,7 @@
     <h2>Be first to try AppraisalMate</h2>
     <p>AppraisalMate is launching on Google Play soon. Get in touch for early access or to talk about your agency.</p>
     <div class="cta">
-      <a class="btn btn-gold" href="mailto:support@appraisemate.com.au?subject=AppraisalMate%20early%20access">Request early access</a>
+      <a class="btn btn-gold js-mail" href="support.html" data-s="AppraisalMate early access">Request early access</a>
       <a class="btn btn-ghost" href="support.html">Support</a>
     </div>
   </div>
@@ -196,5 +196,6 @@ document.getElementById('y').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
 </script>
+<script>document.querySelectorAll(".js-mail").forEach(a=>{const u=["stewart","kay"].join("."),d=["subseaos","com"].join(".");a.href="mai"+"lto:"+u+"@"+d+"?subject="+encodeURIComponent(a.dataset.s||"AppraisalMate");});</script>
 </body>
 </html>

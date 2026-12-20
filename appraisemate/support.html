@@ -20,7 +20,7 @@
 <main class="legal">
 <h2>Get in touch</h2>
 <p>Questions, feedback or something not working? Email us and we'll get back to you, usually within one business day.</p>
-<p><a class="btn btn-gold" href="mailto:support@appraisemate.com.au?subject=AppraisalMate%20support">Email support@appraisemate.com.au</a></p>
+<p><a class="btn btn-gold js-mail" href="support.html" data-s="AppraisalMate support">Email AppraisalMate support</a></p>
 <p>It helps if you include your phone model, the app version (shown in <strong>Setup</strong>) and a screenshot of the problem.</p>
 
 <h2>Common questions</h2>
@@ -42,4 +42,5 @@
   <div><a class="brand" href="index.html" style="color:var(--ink)"><img src="img/icon.png" alt=""><span>Appraisal<b>Mate</b></span></a><p style="margin:12px 0 0">Room by room, feature by feature.</p></div>
   <nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="delete-data.html">Delete your data</a><a href="support.html">Support</a></nav>
 </div><div class="wrap" style="margin-top:30px"><small>© 2026 AppraisalMate. All rights reserved.</small></div></footer>
+<script>document.querySelectorAll(".js-mail").forEach(a=>{const u=["stewart","kay"].join("."),d=["subseaos","com"].join(".");a.href="mai"+"lto:"+u+"@"+d+"?subject="+encodeURIComponent(a.dataset.s||"AppraisalMate");});</script>
 </body></html>
